@@ -1,0 +1,1 @@
+Meus estudos da linguagem C. Em maior parte, exercícios tirados do livro *The C Programming Language*, que se encontram no diretório [knr/](./knr/). Também haverão experimentos de quando aprendi algo novo por fora. Esses estarão em outros diretórios.
